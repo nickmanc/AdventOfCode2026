@@ -1,9 +1,6 @@
 package com.hotmail.nickcooke.aoc2026;
 
-import java.nio.charset.IllegalCharsetNameException;
-import java.util.ArrayList;
 import java.util.HashSet;
-import java.util.List;
 import java.util.Set;
 
 public class Day5 extends AoCSolution {
